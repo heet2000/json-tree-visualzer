@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--header-height: 64px;
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+.rf-node {
+	@apply rounded-md text-xs;
+}
+
+.rf-handle {
+	@apply bg-slate-400;
+}
+
